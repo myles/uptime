@@ -44,9 +44,9 @@
     "url": "https://myles.social",
     "icon": "https://icons.duckduckgo.com/ip3/myles.social.ico",
     "slug": "myles-social",
-    "status": "up",
+    "status": "down",
     "uptime": "99.89%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.69%",
     "uptimeYear": "99.89%",
@@ -63,7 +63,8 @@
       "2026-09-20": 22,
       "2026-10-05": 37,
       "2026-11-16": 20,
-      "2026-11-26": 114
+      "2026-11-26": 114,
+      "2026-12-14": 0
     }
   },
   {
@@ -71,13 +72,13 @@
     "url": "https://fr.myles.social",
     "icon": "https://icons.duckduckgo.com/ip3/fr.myles.social.ico",
     "slug": "fr-myles-social",
-    "status": "up",
+    "status": "down",
     "uptime": "99.93%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.82%",
     "uptimeYear": "99.91%",
-    "time": 493,
+    "time": 494,
     "timeDay": 654,
     "timeWeek": 515,
     "timeMonth": 761,
@@ -87,7 +88,8 @@
       "2026-02-15": 234,
       "2026-02-26": 29,
       "2026-10-05": 37,
-      "2026-11-26": 81
+      "2026-11-26": 81,
+      "2026-12-14": 0
     }
   },
   {
