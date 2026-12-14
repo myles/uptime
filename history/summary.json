@@ -44,17 +44,17 @@
     "url": "https://myles.social",
     "icon": "https://icons.duckduckgo.com/ip3/myles.social.ico",
     "slug": "myles-social",
-    "status": "down",
+    "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.69%",
-    "uptimeYear": "99.89%",
+    "uptimeDay": "99.16%",
+    "uptimeWeek": "99.88%",
+    "uptimeMonth": "99.66%",
+    "uptimeYear": "99.88%",
     "time": 378,
-    "timeDay": 412,
-    "timeWeek": 355,
-    "timeMonth": 671,
-    "timeYear": 384,
+    "timeDay": 340,
+    "timeWeek": 337,
+    "timeMonth": 657,
+    "timeYear": 383,
     "dailyMinutesDown": {
       "2025-12-24": 80,
       "2026-02-15": 201,
@@ -64,7 +64,7 @@
       "2026-10-05": 37,
       "2026-11-16": 20,
       "2026-11-26": 114,
-      "2026-12-14": 0
+      "2026-12-14": 12
     }
   },
   {
@@ -73,11 +73,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/fr.myles.social.ico",
     "slug": "fr-myles-social",
     "status": "down",
-    "uptime": "99.92%",
-    "uptimeDay": "93.72%",
-    "uptimeWeek": "99.10%",
-    "uptimeMonth": "99.61%",
-    "uptimeYear": "99.90%",
+    "uptime": "99.91%",
+    "uptimeDay": "92.88%",
+    "uptimeWeek": "98.98%",
+    "uptimeMonth": "99.58%",
+    "uptimeYear": "99.89%",
     "time": 494,
     "timeDay": 654,
     "timeWeek": 515,
@@ -89,7 +89,7 @@
       "2026-02-26": 29,
       "2026-10-05": 37,
       "2026-11-26": 81,
-      "2026-12-14": 91
+      "2026-12-14": 103
     }
   },
   {
